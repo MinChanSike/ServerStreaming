@@ -1,0 +1,6 @@
+@StreamingAPI_HostAddress = http://localhost:5121
+
+GET {{StreamingAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
